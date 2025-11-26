@@ -1,0 +1,58 @@
+{
+  "name": "graphql-api-automation-framework",
+  "version": "1.0.0",
+  "description": "A professional GraphQL API automation testing framework with a local Apollo e-commerce API.",
+  "main": "dist/server/server.js",
+  "scripts": {
+    "server": "tsx server/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "jest --runInBand",
+    "test:queries": "jest --runInBand tests/queries",
+    "test:mutations": "jest --runInBand tests/mutations",
+    "test:schema": "jest --runInBand tests/schema",
+    "test:auth": "jest --runInBand tests/authentication tests/authorization",
+    "test:negative": "jest --runInBand tests/negative",
+    "test:performance": "jest --runInBand tests/performance",
+    "test:allure": "jest --runInBand",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [
+    "graphql",
+    "api-testing",
+    "automation",
+    "jest",
+    "typescript",
+    "allure"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@apollo/server": "^5.5.1",
+    "@faker-js/faker": "^9.3.0",
+    "dotenv": "^16.4.7",
+    "graphql": "^16.10.0",
+    "graphql-request": "^7.1.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.2",
+    "allure-commandline": "^2.32.0",
+    "allure-jest": "^3.10.2",
+    "eslint": "^9.17.0",
+    "jest-environment-node": "^30.4.1",
+    "prettier": "^3.4.2",
+    "ts-jest": "^29.2.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
