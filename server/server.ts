@@ -32,9 +32,7 @@ export const startServer = async (): Promise<void> => {
   console.log(`GraphQL API is running at ${url}`);
 };
 
-if (require.main === module) {
-  startServer().catch((error: unknown) => {
-    console.error(error);
-    process.exit(1);
-  });
-}
+startServer().catch((error: unknown) => {
+  console.error(error);
+  process.exit(1);
+});
